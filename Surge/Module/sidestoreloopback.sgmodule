@@ -1,4 +1,4 @@
-#!name=SideStore Loopback
+#!name=Local Loopback
 #!desc=用 Surge 替代 LocalDevVPN 做 10.7.0.1 回环
 #!category=网络设置
 
